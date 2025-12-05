@@ -1,0 +1,48 @@
+name: fill_box
+description: A word puzzle game
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  
+  image_path: "assets/icons/app_icon.png"   # your icon path
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  flutter_iconly: ^1.0.2  # For modern icons
+  lottie: ^3.1.2         # For animations
+  google_fonts: ^6.2.1    # For custom fonts
+  flutter_animate: ^4.5.0 # For smooth animations
+  connectivity_plus: ^6.0.3
+  google_mobile_ads: ^5.1.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/bg_1.png
+    - assets/images/bg_2.png
+    - assets/images/bg_3.png
+    - assets/images/bg_4.png
+    - assets/icons/undo_icon.png
+    - assets/icons/hint_icon.png
+    - assets/icons/reveal_icon.png
+    - assets/icons/ad_icon.png
+    - assets/animations/splash_animation.json
+  fonts:
+    - family: Bangers
+      fonts:
+        - asset: assets/fonts/Bangers-Regular.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
